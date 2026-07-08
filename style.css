@@ -1,0 +1,38 @@
+/* إعدادات الخلفية */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* إعدادات حاوية الرسمة */
+#svg-wrapper {
+    width: 300px;
+    height: 300px;
+}
+
+/* هنا السر: تأكد من لون الخط ليظهر بوضوح */
+.rose-path {
+    stroke: #ff0000;      /* لون أحمر فاقع */
+    stroke-width: 5;      /* عرض الخط ليكون واضحاً */
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* إعدادات النص */
+#text-container {
+    color: #ffcccc;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 20px;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    text-shadow: 0 0 10px red;
+}
